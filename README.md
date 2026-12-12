@@ -103,19 +103,3 @@ so a typical error of about 12% is expected. Treat the estimate as a guide, not 
 └── tests/                 # pytest suite (data, model, app)
 ```
 
-## Tests
-
-```bash
-pip install pytest
-pytest
-```
-
-## Deploy
-
-Push to GitHub and create an app on [Streamlit Community Cloud](https://streamlit.io/cloud) pointing
-to `app.py`. If the saved model does not match the server's scikit-learn version, the app retrains
-itself on first start.
-
-## Credits
-
-Data: Dravid Vaishnav (Kaggle); listings originate from Makaan.com. Check the Kaggle page for the data's terms of use before redistributing it.
